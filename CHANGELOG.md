@@ -2,6 +2,13 @@
 
 All notable changes to MSC Scheduled Visibility are documented in this file.
 
+## [1.2.6] - 2026-12-17
+
+### Changed
+
+- Tested up to WordPress 7.2.
+- Removed the duplicate "Tested up to" line from the main plugin file header; it is now declared only in readme.txt, as WordPress.org Plugin Check requires.
+
 ## [1.2.5] - 2026-11-05
 
 ### Fixed

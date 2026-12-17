@@ -2,9 +2,9 @@
 Contributors: djm56
 Tags: scheduling,visibility,content,blocks,recurring
 Requires at least: 5.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.2.5
+Stable tag: 1.2.6
 License: GPL-2.0+
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -56,6 +56,10 @@ The site timezone set under Settings > General.
 3. Configure from Settings > MSC Scheduled Visibility.
 
 == Changelog ==
+
+= 1.2.6 =
+* Changed: Tested up to WordPress 7.2.
+* Changed: Removed the duplicate "Tested up to" line from the main plugin file header; it is now declared only in readme.txt, as WordPress.org Plugin Check requires.
 
 = 1.2.5 =
 * Fixed: Scheduling guard logic — post-shape handling reordered so `WP_Post` is checked via `instanceof` before bare numeric IDs.
@@ -110,6 +114,9 @@ The site timezone set under Settings > General.
 * Initial release with full scheduling features.
 
 == Upgrade Notice ==
+
+= 1.2.6 =
+Compatibility release: tested up to WordPress 7.2. No functional changes.
 
 = 1.2.5 =
 Security scan release: scheduling guard cleanup, type-safety casts, and static-analysis baseline burn-down. Recommended update.
